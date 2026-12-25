@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+smart-contract/node_modules/
+
+# Hardhat build artifacts & caches
+smart-contract/artifacts/
+smart-contract/cache/
+smart-contract/types/
+smart-contract/Microsoft/
+
+# Environment & secrets (NEVER commit private keys or API keys!)
+.env
+.env.*
+*.env
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+
+# Local course reference & personal files (not part of the shared repo)
+/10 Koleksi Data.pdf
+/24523179_Latihan MetaMask.pdf
+/Tugas.png
+/TicketChain.sol
